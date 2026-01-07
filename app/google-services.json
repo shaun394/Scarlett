@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "815379471937",
+    "project_id": "scarlett-73b2d",
+    "storage_bucket": "scarlett-73b2d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:815379471937:android:4e16a9765b60572662b0c0",
+        "android_client_info": {
+          "package_name": "com.scarlett.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMQf4DY5deTCQPn-Q75LvqrjFc2L25j20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,20 @@
+# Gradle
+.gradle/
+build/
+
+# Local configuration file (SDK path, etc)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Mac / Windows junk
+.DS_Store
+Thumbs.db
+
+# Kotlin/Java build output
+out/
