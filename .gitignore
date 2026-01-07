@@ -18,3 +18,4 @@ Thumbs.db
 
 # Kotlin/Java build output
 out/
+app/google-services.json
